@@ -1,0 +1,120 @@
+{
+  "category": "hexcasting:patterns/spells",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "hexconjuring:conjured_pickaxe"
+  },
+  "id": "hexcasting:patterns/spells/hexconjuring_conjure_tool_spells",
+  "name": "hexconjuring.entry.conjuretoolspells",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hexconjuring.patterns.spells.conjure_tool_spells.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "text": "guide.hexconjuring.patterns.spells.conjure_tool_spells.1.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexconjuring:conjurepickaxe",
+      "input": "guide.hexconjuring.patterns.spells.conjure_tool_spells.2.input",
+      "op_id": "hexconjuring:conjurepickaxe",
+      "output": "",
+      "text": "guide.hexconjuring.patterns.spells.conjure_tool_spells.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexconjuring:conjureaxe",
+      "input": "guide.hexconjuring.patterns.spells.conjure_tool_spells.3.input",
+      "op_id": "hexconjuring:conjureaxe",
+      "output": "",
+      "text": "guide.hexconjuring.patterns.spells.conjure_tool_spells.3.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexconjuring:conjuresword",
+      "input": "guide.hexconjuring.patterns.spells.conjure_tool_spells.4.input",
+      "op_id": "hexconjuring:conjuresword",
+      "output": "",
+      "text": "guide.hexconjuring.patterns.spells.conjure_tool_spells.4.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexconjuring:conjureshovel",
+      "input": "guide.hexconjuring.patterns.spells.conjure_tool_spells.5.input",
+      "op_id": "hexconjuring:conjureshovel",
+      "output": "",
+      "text": "guide.hexconjuring.patterns.spells.conjure_tool_spells.5.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexconjuring:conjurehoe",
+      "input": "guide.hexconjuring.patterns.spells.conjure_tool_spells.6.input",
+      "op_id": "hexconjuring:conjurehoe",
+      "output": "",
+      "text": "guide.hexconjuring.patterns.spells.conjure_tool_spells.6.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexconjuring:conjurebird",
+      "input": "guide.hexconjuring.patterns.spells.conjure_tool_spells.7.input",
+      "op_id": "hexconjuring:conjurebird",
+      "output": "",
+      "text": "guide.hexconjuring.patterns.spells.conjure_tool_spells.7.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 0,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

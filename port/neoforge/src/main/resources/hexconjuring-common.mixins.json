@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "net.hexconjuring.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "HexconjuringMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
