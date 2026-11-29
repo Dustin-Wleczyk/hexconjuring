@@ -7,6 +7,7 @@
     "neoforge": "26.3.0.98",
     "java": 25
   },
+  "neoforge_compatibility": "[26.3.0.98,26.3.0.102]",
   "reference_rc3_jar": "hexconjuring-1.0.1+26.3.1.dev.sha256-1016b00121e3.jar",
   "reference_rc3_sha256": "1016b00121e349e2b59a30968f2cbfe6a12e8b6702b10058f542de31fc1518fa",
   "upstream_author_attribution": "Unverified. Upstream credits demonpie, Luckly, Endaboi.",
