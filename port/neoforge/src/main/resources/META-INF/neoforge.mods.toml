@@ -10,7 +10,7 @@ description='''Conjure objects, tools and a tameable bird.'''
 [[dependencies.hexconjuring]]
 modId="neoforge"
 type="required"
-versionRange="[26.3.0.98]"
+versionRange="[26.3.0.98,26.3.0.102]"
 ordering="NONE"
 side="BOTH"
 [[dependencies.hexconjuring]]
