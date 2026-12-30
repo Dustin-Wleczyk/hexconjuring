@@ -1,6 +1,7 @@
 package net.hexconjuring.api.config;
 
-import net.hexconjuring.Hexconjuring;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 import java.util.Collection;
 
@@ -10,6 +11,7 @@ import java.util.Collection;
  * feel free to remove anything related to them in this class and platform-specific config implementations.
  */
 public class HexconjuringConfig {
+    private static final Logger LOGGER = LoggerFactory.getLogger("hexconjuring");
     private static final CommonConfigAccess dummyCommon = new CommonConfigAccess() {
     };
     private static final ClientConfigAccess dummyClient = new ClientConfigAccess() {
@@ -35,7 +37,7 @@ public class HexconjuringConfig {
 
     public static void setCommon(CommonConfigAccess common) {
         if (HexconjuringConfig.common != dummyCommon) {
-            Hexconjuring.LOGGER.warn("CommonConfigAccess was replaced! Old {} New {}", HexconjuringConfig.common.getClass().getName(), common.getClass().getName());
+            LOGGER.warn("CommonConfigAccess was replaced! Old {} New {}", HexconjuringConfig.common.getClass().getName(), common.getClass().getName());
         }
         HexconjuringConfig.common = common;
     }
@@ -46,7 +48,7 @@ public class HexconjuringConfig {
 
     public static void setClient(ClientConfigAccess client) {
         if (HexconjuringConfig.client != dummyClient) {
-            Hexconjuring.LOGGER.warn("ClientConfigAccess was replaced! Old {} New {}", HexconjuringConfig.client.getClass().getName(), client.getClass().getName());
+            LOGGER.warn("ClientConfigAccess was replaced! Old {} New {}", HexconjuringConfig.client.getClass().getName(), client.getClass().getName());
         }
         HexconjuringConfig.client = client;
     }
@@ -58,7 +60,7 @@ public class HexconjuringConfig {
     public static void setServer(ServerConfigAccess server) {
 
         if (HexconjuringConfig.server != dummyServer) {
-            Hexconjuring.LOGGER.warn("ServerConfigAccess was replaced! Old {} New {}", HexconjuringConfig.server.getClass().getName(), server.getClass().getName());
+            LOGGER.warn("ServerConfigAccess was replaced! Old {} New {}", HexconjuringConfig.server.getClass().getName(), server.getClass().getName());
         }
         HexconjuringConfig.server = server;
     }
